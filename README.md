@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**rikymada/rikymada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Riccardo Madaro 👋
 
-Here are some ideas to get you started:
+Software Developer based in Milan, Italy, with professional
+experience in web applications, database management and
+business software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently expanding my expertise in Python, enterprise
+backend development and AI Engineering.
+
+## Professional Experience
+
+- Web application development
+- Business management systems
+- REST API development and integration
+- Relational database design
+- Software maintenance and troubleshooting
+- Technical requirements analysis
+
+## Technical Skills
+
+### Current Stack
+- PHP
+- JavaScript
+- SQL / MySQL
+- HTML & CSS
+- WordPress
+- Git
+
+### Currently Learning
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Docker
+- Automated Testing
+- Software Architecture
+- CI/CD
+- Artificial Intelligence
+
+## Education
+
+Computer Engineering — eCampus University
+
+## Career Interests
+
+- Enterprise Software Engineering
+- Backend Development
+- Technology Consulting
+- AI Engineering & Automation
+
+## Portfolio
+
+Currently building a collection of personal projects focused
+on scalable backend applications, software architecture
+and artificial intelligence.
